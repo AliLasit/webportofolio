@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #faf9f7;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #2b6cb0;
+}
+
+.halaman {
+  display: none;
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.halaman.aktif {
+  display: block;
+}
+
+.foto-profil {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 3px solid #eee;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 14px;
+}
+
+h1 span {
+  color: #2b6cb0;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  color: #222;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #2b6cb0;
+  font-weight: 700;
+}
+
+p {
+  color: #555;
+  line-height: 1.75;
+  margin-bottom: 6px;
+}
+
+button {
+  background: #2b6cb0;
+  color: white;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 25px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1a4f8a;
+}
+
+/* ABOUT */
+.about-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: left;
+}
+
+.about-blok {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+/* KARTU PROYEK */
+.kartu-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: left;
+}
+
+.kartu {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.kartu img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.kartu-isi {
+  padding: 20px;
+}
+
+.kartu-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2b6cb0;
+  margin-bottom: 6px;
+}
+
+.kartu-isi h3 {
+  font-size: 1.1rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.kartu-isi p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+/* FORM KONTAK */
+.form-kontak {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 420px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.form-kontak input,
+.form-kontak textarea {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.88rem;
+  outline: none;
+}
+
+.form-kontak input:focus,
+.form-kontak textarea:focus {
+  border-color: #2b6cb0;
+}
+
+#daftar-komentar {
+  max-width: 420px;
+  margin: 24px auto 0;
+  text-align: left;
+}
+
+.komentar-item {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.komentar-nama {
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.komentar-teks {
+  font-size: 0.85rem;
+  color: #666;
+}
